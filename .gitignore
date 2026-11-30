@@ -14,3 +14,13 @@
 # Avoid your project being littered with annoying .DS_Store files!
 .DS_Store
 .prettierignore
+
+# Node / Vite
+node_modules/
+dist/
+.env
+.env.local
+
+# Python / FastAPI (for Step 4)
+__pycache__/
+.venv/
