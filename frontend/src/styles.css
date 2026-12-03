@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red: #FC4747;
+  --color-dark-blue: #10141E;
+  --color-greyish-blue: #5A698F;
+  --color-semi-dark-blue: #161D2F;
+  --font-sans: "Outfit", sans-serif;
+}
+
+body {
+  background-color: var(--color-dark-blue);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-weight: 300;
+}
