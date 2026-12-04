@@ -1,3 +1,7 @@
+import { Link } from "react-router-dom";
+import AuthInput from "../../components/AuthInput.jsx";
+
+
 function Signup() {
   return (
     <main className="flex min-h-screen flex-col items-center px-6 pt-[9.65vh]">
@@ -15,56 +19,44 @@ function Signup() {
           Sign Up
         </h1>
 
-        <form className="mt-10">
-          <label className="sr-only" htmlFor="email">
-            Email address
-          </label>
-          <input
+        <form className="mt-10 flex flex-col gap-6">
+          <AuthInput
+            label="Email address"
             id="email"
             name="email"
             type="email"
             placeholder="Email address"
             autoComplete="email"
-            required
-            className="block h-[37px] w-full border-0 border-b border-solid border-greyish-blue bg-transparent px-3 pt-0 pb-4 text-[15px] font-light leading-normal text-white placeholder:text-white/50 focus:border-red focus:outline-none"
           />
 
-          <label className="sr-only" htmlFor="password">
-            Password
-          </label>
-          <input
+          <AuthInput
+            label="Password"
             id="password"
             name="password"
             type="password"
             placeholder="Password"
             autoComplete="current-password"
             required
-            className="mt-6 block h-[37px] w-full border-0 border-b border-solid border-greyish-blue bg-transparent px-3 pt-0 pb-4 text-[15px] font-light leading-normal text-white placeholder:text-white/50 focus:border-red focus:outline-none"
           />
 
-           <label className="sr-only" htmlFor="password">
-            Repeat Password
-          </label>
-          <input
-            id="password"
-            name="password"
+           <AuthInput
+            label="Repeat Password"
+            id="repeat-password"
+            name="repeat-password"
             type="password"
             placeholder="Repeat password"
             autoComplete="current-password"
             required
-            className="mt-6 block h-[37px] w-full border-0 border-b border-solid border-greyish-blue bg-transparent px-3 pt-0 pb-4 text-[15px] font-light leading-normal text-white placeholder:text-white/50 focus:border-red focus:outline-none"
           />
 
-          <button type="submit" className="mt-10 h-12 w-full rounded-md bg-red text-[15px] font-light text-white transition-colors hover:bg-white hover:text-dark-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+          <button type="submit" className="mt-4 h-12 w-full rounded-md bg-red text-[15px] font-light text-white transition-colors hover:bg-white hover:text-dark-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
             Create account
           </button>
         </form>
 
         <p className="mt-6 text-center text-[15px] font-light leading-[19px]">
-          Already have an account?{" "}
-          <a className="text-red hover:underline" href="/login">
-            Log In
-          </a>
+          Already have an account?
+          <Link to = "/Login" className="text-red hover:underline ml-1">Log In</Link>
         </p>
       </section>
     </main>
