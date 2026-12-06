@@ -1,6 +1,7 @@
 import {BrowserRouter, Routes, Route, Navigate} from "react-router-dom";
 import Login from "./pages/auth/login.jsx";
 import Signup from "./pages/auth/Signup.jsx";
+import UpcomingPreview from "./components/Upcoming.jsx";
 
 function App() {
   return(
@@ -11,6 +12,7 @@ function App() {
 
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+        <Route path="/upcoming" element={<UpcomingPreview />} />
       </Routes>
     </BrowserRouter>
   );
