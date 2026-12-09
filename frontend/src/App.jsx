@@ -8,12 +8,12 @@ function App() {
   return(
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Navigate to="/home" />} />
+        <Route path="/" element={<Navigate to="/Home" />} />
 
-        <Route path="/home" element={<Home />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="/signup" element={<Signup />} />
-        <Route path="/upcoming" element={<UpcomingPreview />} />
+        <Route path="/Home" element={<Home />} />
+        <Route path="/Login" element={<Login />} />
+        <Route path="/Signup" element={<Signup />} />
+        <Route path="/Upcoming" element={<UpcomingPreview />} />
       </Routes>
     </BrowserRouter>
   );
