@@ -48,7 +48,8 @@ function Login() {
             type="submit"
             className="mt-4 h-12 w-full rounded-md bg-red text-[15px] font-light text-white transition-colors hover:bg-white hover:text-dark-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
-            Login to your account
+            <Link to="/home">Login to your account</Link>
+            
           </button>
         </form>
 
